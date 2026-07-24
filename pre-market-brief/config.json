@@ -1,0 +1,9 @@
+{
+  "name": "Pre-Market Briefing",
+  "schedule": "0 12 * * 1-5",
+  "time_et": "8:00 AM",
+  "tickers": ["SPY", "QQQ", "DIA", "^VIX", "^TNX", "ES=F", "NQ=F", "GC=F", "CL=F", "BTC-USD"],
+  "sector_etfs": ["XLK", "XLF", "XLE", "XLI", "XLV", "XLP", "XLU", "XLY", "XLB", "XLRE", "XLC", "IWM"],
+  "model": "deepseek/deepseek-v4-flash",
+  "enabled_toolsets": ["terminal", "file"]
+}

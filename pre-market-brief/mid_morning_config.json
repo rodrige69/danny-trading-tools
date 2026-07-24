@@ -1,0 +1,7 @@
+{
+  "name": "Mid-Morning Check-in",
+  "schedule": "0 14 * * 1-5",
+  "time_et": "10:00 AM",
+  "description": "Cross-references portfolio, market data, Notion journal, and trading rules 1hr after open",
+  "model": "deepseek/deepseek-v4-flash"
+}
